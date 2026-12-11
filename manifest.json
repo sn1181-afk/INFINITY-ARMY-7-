@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Infinity ARMY 7 汉化插件",
+  "version": "12.2.4",
+  "description": "Infinity ARMY 7 官方军表网页独立汉化扩展（免油猴，支持一键中/英切换）",
+  "author": "乐神局文史部",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Infinity ARMY 7 汉化插件",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://infinityuniverse.com/army/*",
+        "https://infinitytheuniverse.com/army/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

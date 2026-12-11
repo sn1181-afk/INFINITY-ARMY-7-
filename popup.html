@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 268px;
+      padding: 16px;
+      background: #0d1b2a;
+      color: #e6f1ff;
+      font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+      font-size: 13px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #1f3b5c;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+    .title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #4cc9f0;
+      letter-spacing: 0.3px;
+    }
+    .ver {
+      font-size: 11px;
+      color: #8da9c4;
+      background: #162a42;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #13253a;
+      border: 1px solid #1f3b5c;
+      border-radius: 8px;
+      padding: 11px 12px;
+      margin-bottom: 10px;
+    }
+    .label {
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .sub {
+      font-size: 11px;
+      color: #8da9c4;
+      margin-top: 2px;
+    }
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 42px;
+      height: 22px;
+      flex-shrink: 0;
+    }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background-color: #3a506b;
+      transition: 0.2s;
+      border-radius: 22px;
+    }
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 16px;
+      width: 16px;
+      left: 3px;
+      bottom: 3px;
+      background-color: #ffffff;
+      transition: 0.2s;
+      border-radius: 50%;
+    }
+    input:checked + .slider { background-color: #00b4d8; }
+    input:checked + .slider:before { transform: translateX(20px); }
+    .hint {
+      font-size: 11px;
+      color: #8da9c4;
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: #1b3a5c;
+      color: #caf0f8;
+      border: 1px solid #2b5888;
+      border-radius: 6px;
+      padding: 8px 0;
+      font-size: 12px;
+      font-weight: 600;
+      transition: background 0.15s;
+    }
+    .btn:hover { background: #244e7a; }
+    .footer {
+      margin-top: 10px;
+      text-align: right;
+      font-size: 10px;
+      color: #627d98;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="title">Infinity ARMY 7 汉化</div>
+    <div class="ver">v12.2.4</div>
+  </div>
+  <div class="row">
+    <div>
+      <div class="label">网页自动汉化</div>
+      <div class="sub" id="statusText">已开启</div>
+    </div>
+    <label class="switch">
+      <input type="checkbox" id="toggleSwitch" checked />
+      <span class="slider"></span>
+    </label>
+  </div>
+  <div class="hint">切换开关后，已打开的 Infinity ARMY 7 军表页面会自动刷新并切换中/英文显示。</div>
+  <a class="btn" href="https://infinityuniverse.com/army/infinity" target="_blank">打开 Infinity ARMY 7 军表</a>
+  <div class="footer">乐神局文史部 · 2026-12-11</div>
+  <script src="popup.js"></script>
+</body>
+</html>
